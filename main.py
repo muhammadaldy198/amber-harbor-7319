@@ -2,8 +2,9 @@
 import os
 
 LINE = (
-    "Out of office until Monday: this auto-reply rejected my cover "
-    "Derek's resignation 3 times, so HR lists him as permanent."
+    "Out of office until Monday: I told my boss Priya I was recharging, "
+    "but at 2:15 she found me asleep in my car with a burrito on my "
+    "chest and signed me off sick."
 )
 
 
