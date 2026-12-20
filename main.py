@@ -2,9 +2,8 @@
 import os
 
 LINE = (
-    "Out of office until Monday: I told my boss Priya I was recharging, "
-    "but at 2:15 she found me asleep in my car with a burrito on my "
-    "chest and signed me off sick."
+    "Out until Monday: I've taken 3 hostages — the biscuit tin, "
+    "Derek's charger, and the good chair. Negotiations open Thursday."
 )
 
 
